@@ -69,6 +69,10 @@ h1 {
     --link: #4f46e5;
     --link-hover: #3730a3;
   }
+
+  .post-date {
+    color: #6e6c68;
+  }
 }
 
 /* Navigation: a row above main on small screens, a column on the left otherwise */
