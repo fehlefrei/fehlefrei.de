@@ -21,16 +21,19 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+
+  --link: #8b92ff;
+  --link-hover: #a9aeff;
 }
 
 a {
   font-weight: 500;
-  color: #646cff;
+  color: var(--link);
   text-decoration: inherit;
 }
 
 a:hover {
-  color: #535bf2;
+  color: var(--link-hover);
 }
 
 ul {
@@ -62,14 +65,9 @@ h1 {
 
     --color-heading: #0a74a8;
     --color-current: #111111;
-  }
 
-  a:hover {
-    color: #747bff;
-  }
-
-  .post-date {
-    color: #7a7a7a;
+    --link: #4f46e5;
+    --link-hover: #3730a3;
   }
 }
 
