@@ -11,8 +11,8 @@ interface Props {
 
 const { frontmatter } = Astro.props;
 const title = frontmatter?.title
-  ? `${frontmatter.title} | Michael Krebs`
-  : (Astro.props.title ?? "Michael Krebs");
+  ? `${frontmatter.title} | fehlefrei`
+  : (Astro.props.title ?? "fehlefrei");
 const description =
   frontmatter?.description ??
   Astro.props.description ??
